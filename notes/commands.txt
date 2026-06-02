@@ -1,0 +1,9 @@
+mkdir
+cd
+pwd
+ls
+touch
+grep
+find
+git init
+git status
